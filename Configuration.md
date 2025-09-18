@@ -1,5 +1,3 @@
-# Configuration
-
 ## Environment Variables
 Create a `.env` file:
 ```
