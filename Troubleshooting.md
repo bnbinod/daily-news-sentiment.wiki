@@ -13,4 +13,4 @@
 - Verify API key is valid
 - Check rate limits
 
-[[Back to Home]]
+[[Home]]
